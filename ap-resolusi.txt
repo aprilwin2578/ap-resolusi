@@ -1,0 +1,5 @@
+Rencana Kerja ke Depan untuk April Programming
+membuat aplikasi web programming agresif
+membuat aplikasi dengan laravel
+membuat aplikasi dengan react js
+
